@@ -1,52 +1,69 @@
 # Sobre Mim
 
-Olá! 👋 Meu nome é Thiago Mota, sou um Engenheiro de Software focado em .NET apaixonado por criar software de qualidade e seguir as melhores práticas de desenvolvimento. Este repositório serve como uma introdução ao meu trabalho e às minhas habilidades.
-- 📚 Cursando Desenvolvimento de Software Multiplataforma na Fatec Mauá (técnologo);
-- 👨‍🎓 Formado em Desenvolvimento de Sistemas pela Etec RGS (técnico);
-- 🌱 Estou sempre buscando aprender e me aprimorar, especialmente nas áreas de boas práticas de desenvolvimento, arquitetura de software e tecnologias relacionadas ao ecossistema .NET.
+Olá! 👋 Meu nome é Thiago Mota, sou Engenheiro de Software com foco em **.NET, React e AWS**, atuando no desenvolvimento de soluções full stack de alta escala no setor financeiro e na criação de produtos SaaS.
+
+- 💼 Engenheiro de Software no **BTG Pactual**, atuando na evolução de sistemas críticos de onboarding corporativo, gestão de acessos e integrações assíncronas;
+- ☁️ Certificado **AWS Cloud Practitioner (CLF-C02)** (com *AWS AI Practitioner* em andamento);
+- 🚀 Criador do **Plataforma 5.5**, SaaS de gestão operacional voltado para estéticas automotivas;
+- 🎓 Bacharelado em Engenharia de Software (**Uninter**), Tecnólogo em Desenvolvimento de Software Multiplataforma (**Fatec Mauá**) e Técnico em Desenvolvimento de Sistemas (**Etec RGS**).
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cs" height="50" alt="csharp logo"  />
-  <img width="15" />
-  <img src="https://skillicons.dev/icons?i=dotnet" height="50" alt="dot-net logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" alt="html5 logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50" alt="css3 logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" alt="javascript logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="50" alt="typescript logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50" alt="react logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="50" alt="nextjs logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="45" alt="mssql logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="50" alt="mongodb logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50" alt="git logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="50" alt="azure logo"  />
-  <img width="15" />
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="50" alt="docker logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg" height="50" alt="rabbitmq logo"  />
-  <img width="15" />
+  <img src="https://skillicons.dev/icons?i=cs" height="48" alt="csharp logo" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=dotnet" height="48" alt="dotnet logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="48" alt="java logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="48" alt="spring logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="48" alt="python logo" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=aws" height="48" alt="aws logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="48" alt="azure logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="48" alt="postgresql logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="45" alt="mssql logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="48" alt="mongodb logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="48" alt="redis logo" />
+  <br/><br/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="48" alt="react logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="48" alt="angular logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="48" alt="nextjs logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="48" alt="typescript logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="48" alt="javascript logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="48" alt="html5 logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="48" alt="css3 logo" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/docker/2496ED" height="48" alt="docker logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg" height="48" alt="rabbitmq logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="48" alt="grafana logo" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=git" height="48" alt="git logo" />
 </div>
 
 ## Habilidades
 
-- 💻 Back-end: C#, ASP.NET Core, Entity Framework Core, JWT, FluentValidation, Mapster
-- 🎨 Front-end: Next.js, React, TypeScript, JavaScript, HTML, CSS
-- 💾 Banco de Dados: Microsoft SQL Server, MySQL, NoSQL (MongoDB)
-- 🧪 Testes: xUnit, Moq, Testes Unitários e de Integração
-- 🧠 Arquitetura e Design: SOLID, Clean Code, Clean Architecture, Design Patterns
-- 🐳 Infraestrutura e DevOps: Docker, Docker-Compose, Azure
-- 💬 Mensageria: RabbitMQ, MassTransit
-- 🔁 CI/CD e Versionamento: Git, GitHub, GitHub Actions, Azure DevOps
-- 📋 Metodologias Ágeis: Scrum, Kanban
+- 💻 **Back-End:** C#, .NET 8/10, ASP.NET Core Web API, Entity Framework Core, MediatR, LINQ, FluentValidation, Mapster, JWT, Java, Spring, Python
+- 🎨 **Front-End:** React, Angular, Next.js, TypeScript, JavaScript, HTML5, CSS3, Material UI
+- 🧠 **Arquitetura & Boas Práticas:** Clean Architecture, Vertical Slice Architecture (VSA), Domain-Driven Design (DDD), SOLID, Design Patterns, RESTful APIs
+- ☁️ **Cloud & DevOps:** AWS (S3, SNS, SQS, Lambda, CloudWatch, DynamoDB), Azure, Docker, Docker Compose, CI/CD (GitHub Actions, Azure DevOps)
+- 💾 **Banco de Dados:** PostgreSQL, SQL Server, MySQL, MongoDB, DynamoDB, Redis
+- 💬 **Mensageria:** RabbitMQ, MassTransit, AWS SQS/SNS
+- 🧪 **Testes & Qualidade:** xUnit, Moq, Fluent Assertions, Bogus, Testes de Unidade e Integração
+- 📊 **Observabilidade:** Datadog, Grafana, Seq, ArgoCD
+- 📋 **Metodologias Ágeis:** Scrum, Kanban
 
 ## Contato
 
@@ -74,4 +91,3 @@ Olá! 👋 Meu nome é Thiago Mota, sou um Engenheiro de Software focado em .NET
 </div>
 
 ###
-
