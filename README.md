@@ -1,6 +1,6 @@
 # Sobre Mim
 
-Olá! 👋 Meu nome é Thiago Mota, sou um Desenvolvedor .NET apaixonado por criar software de qualidade e seguir as melhores práticas de desenvolvimento. Este repositório serve como uma introdução ao meu trabalho e às minhas habilidades.
+Olá! 👋 Meu nome é Thiago Mota, sou um Engenheiro de Software focado em .NET apaixonado por criar software de qualidade e seguir as melhores práticas de desenvolvimento. Este repositório serve como uma introdução ao meu trabalho e às minhas habilidades.
 - 📚 Cursando Desenvolvimento de Software Multiplataforma na Fatec Mauá (técnologo);
 - 👨‍🎓 Formado em Desenvolvimento de Sistemas pela Etec RGS (técnico);
 - 🌱 Estou sempre buscando aprender e me aprimorar, especialmente nas áreas de boas práticas de desenvolvimento, arquitetura de software e tecnologias relacionadas ao ecossistema .NET.
